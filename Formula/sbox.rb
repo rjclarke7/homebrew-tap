@@ -1,14 +1,14 @@
 class Sbox < Formula
   desc "Isolated Linux VM sandboxes for autonomous CLI coding agents"
   homepage "https://github.com/rjclarke7/sbox"
-  url "https://github.com/rjclarke7/sbox/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "e74a71495c88ea14ab6548f10b55e232b92afe5468c85b3c4469232c3193f798"
+  url "https://github.com/rjclarke7/sbox/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "922f5b3cd4d26ac6c3f1ae4437691bbd401968bc6258718883578586d31baa5c"
   license "MIT"
   head "https://github.com/rjclarke7/sbox.git", branch: "main"
 
   depends_on arch: :arm64
-  depends_on macos: :ventura
   depends_on "lima"
+  depends_on macos: :ventura
 
   def install
     libexec.install "skills/agent-sandbox-bootstrap/scripts/sbox"
