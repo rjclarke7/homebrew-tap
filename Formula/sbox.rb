@@ -1,8 +1,8 @@
 class Sbox < Formula
   desc "Isolated Linux VM sandboxes for autonomous CLI coding agents"
   homepage "https://github.com/rjclarke7/sbox"
-  url "https://github.com/rjclarke7/sbox/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "922f5b3cd4d26ac6c3f1ae4437691bbd401968bc6258718883578586d31baa5c"
+  url "https://github.com/rjclarke7/sbox/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "b241a2cfddc7757ba2f4f281c3bc2a56f02ef33c17ae26654d01c45a06ecc681"
   license "MIT"
   head "https://github.com/rjclarke7/sbox.git", branch: "main"
 
