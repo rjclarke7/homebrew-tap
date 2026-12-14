@@ -1,8 +1,8 @@
 class Sbox < Formula
-  desc "Isolated Linux VM sandboxes for autonomous CLI coding agents"
+  desc "Isolated Linux VM sandboxes for desktop, IDE, and CLI coding agents"
   homepage "https://github.com/rjclarke7/sbox"
-  url "https://github.com/rjclarke7/sbox/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "b241a2cfddc7757ba2f4f281c3bc2a56f02ef33c17ae26654d01c45a06ecc681"
+  url "https://github.com/rjclarke7/sbox/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "318eadec927dd96bceb66daa0e22702be8613bec7b27b3b7f420f2b5bc301113"
   license "MIT"
   head "https://github.com/rjclarke7/sbox.git", branch: "main"
 
@@ -15,6 +15,7 @@ class Sbox < Formula
     inreplace libexec/"sbox", "#!/usr/bin/env python3", "#!/usr/bin/python3"
 
     pkgshare.install "skills/agent-sandbox-bootstrap/assets"
+    pkgshare.install "skills/agent-sandbox-bootstrap/menubar"
     pkgshare.install "skills/agent-sandbox-bootstrap/references"
     (pkgshare/"scripts").install "skills/agent-sandbox-bootstrap/scripts/shell-hook.sh"
 
@@ -32,6 +33,10 @@ class Sbox < Formula
     <<~EOS
       To finish setting up sbox:
         sbox setup
+
+      sbox setup installs one lightweight Menu Bar helper (~15 MB RAM, ~0% idle CPU)
+      to toggle global sandboxing, auto-wake the VM when Antigravity connects over SSH,
+      and sleep the VM when idle. Pass --no-menubar to run CLI-only.
     EOS
   end
 
