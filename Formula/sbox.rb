@@ -1,8 +1,8 @@
 class Sbox < Formula
   desc "Isolated Linux VM sandboxes for desktop, IDE, and CLI coding agents"
   homepage "https://github.com/rjclarke7/sbox"
-  url "https://github.com/rjclarke7/sbox/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "ccf65f42c0cf9609f4fc89c1cd97d737f559ecf655e49fdae045aa2db4ae9c48"
+  url "https://github.com/rjclarke7/sbox/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "9bf00cc2912e1be6ac463f87551160721c4ebb53b82f2dc54401139b22480fe7"
   license "MIT"
   head "https://github.com/rjclarke7/sbox.git", branch: "main"
 
@@ -37,6 +37,14 @@ class Sbox < Formula
       sbox setup installs one lightweight Menu Bar helper (~15 MB RAM, ~0% idle CPU)
       to toggle global sandboxing, auto-wake the VM when Antigravity connects over SSH,
       and sleep the VM when idle. Pass --no-menubar to run CLI-only.
+
+      To remove sbox completely, run this BEFORE `brew uninstall sbox`
+      (Homebrew cannot remove the VMs, SSH host, shell hooks or menu bar app):
+        sbox uninstall
+
+      Already ran `brew uninstall` first? Finish with:
+        ~/.local/state/agent-sandbox/runtime/scripts/sbox uninstall
+      or use "Finish Uninstalling sbox…" in the menu bar.
     EOS
   end
 
